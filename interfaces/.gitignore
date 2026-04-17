@@ -1,0 +1,12 @@
+# Carpeta de compilados Java
+target/
+
+# Archivos de configuración de VS Code (opcionales, no necesarios en el repo)
+.vscode/
+.classpath
+.project
+.settings/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
